@@ -1,5 +1,6 @@
-Implementation: Node.js + Puppeteer Service
-1. Create Node.js Video Service
+# Implementation: Node.js + Puppeteer Service
+
+### 1. Create Node.js Video Service
 
 `
 // server/src/services/mapboxVideoService.js
@@ -611,7 +612,7 @@ class MapboxVideoService {
 module.exports = MapboxVideoService;
 `
 
-2. Express API Endpoint
+### 2. Express API Endpoint
 
 `// server/src/routes/video.js
 const express = require('express');
