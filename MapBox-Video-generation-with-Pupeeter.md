@@ -1,6 +1,8 @@
 Implementation: Node.js + Puppeteer Service
 1. Create Node.js Video Service
-`// server/src/services/mapboxVideoService.js
+
+`
+// server/src/services/mapboxVideoService.js
 const puppeteer = require('puppeteer');
 const ffmpeg = require('fluent-ffmpeg');
 const path = require('path');
@@ -606,7 +608,8 @@ class MapboxVideoService {
   }
 }
 
-module.exports = MapboxVideoService;`
+module.exports = MapboxVideoService;
+`
 
 2. Express API Endpoint
 
